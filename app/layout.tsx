@@ -126,6 +126,7 @@ export default function RootLayout({
             }),
           }}
         />
+        <script src="https://ragbasedchatbotpoc.ai.studio/widget.js" data-chatbot-id="bot_294f7616a2db" async></script>
       </body>
     </html>
   );
